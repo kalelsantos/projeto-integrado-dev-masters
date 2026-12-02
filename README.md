@@ -4,17 +4,17 @@
 # Integrantes
 [Kalel Santos](https://github.com/kalelsantos)<br>
 **Contribuição Técnica:**<br>
-Irá liderar o desenvolvimento do Banco de Dados e da interface gráfica do sistema com Python/Streamlit (LOPAL) e auxiliará na estruturação responsiva da Landing Page em HTML/CSS(LIMA)
+Responsável pelo desenvolvimento integral do sistema principal e da interface gráfica em Python/Streamlit, incluindo toda a criação e integração do banco de dados SQLite (LOPAL). Também realizou ajustes e correções na Landing Page em HTML/CSS (LIMA) e auxiliou no levantamento de requisitos do projeto (LER).
 <br>
 <br>
 [Herique Batista](https://github.com/henriquebatista09)<br>
 **Contribuição Técnica:**<br>
-Responsável por toda a documentação técnica, englobando a criação do Documento de Visão, Cronograma detalhado e Matriz de Requisitos(LER).
+Responsável pela documentação técnica e pelo levantamento de requisitos do projeto, englobando a criação do Documento de Visão, Cronograma detalhado e Matriz de Requisitos (LER), além da configuração das máquinas virtuais e instalação dos sistemas operacionais Windows 10 e Linux Debian(SOP).
 <br>
 <br>
 [Samuel Pretti](https://github.com/samuelpretti)<br>
 **Contribuição Técnica:**<br>
-Irá focar no desenvolvimento da identidade visual e da responsividade da Landing Page em HTML/CSS (LIMA) e apoiará na integração do banco de dados SQLite no sistema principal Python/Streamlit(LOPAL)<br>
+Responsável pelo desenvolvimento da identidade visual, estrutura e responsividade da Landing Page em HTML/CSS (LIMA), além da configuração do ambiente e conteinerização da aplicação utilizando Docker.(ARI)<br>
 
 # Links dos arquivos separados por matéria
 
