@@ -45,3 +45,6 @@ Responsável pelo desenvolvimento da identidade visual, estrutura e responsivida
 
 **[Repositório Código-Fonte do Sistema Python](https://github.com/kalelsantos/projeto-integrado-python)**<br>
 **[Link Wireframe Sistema Python 19.11.2026](https://wireframe.cc/LUqDHd)**
+
+## Vídeo Pitch
+**[Vídeo-Pitch editado]()**
