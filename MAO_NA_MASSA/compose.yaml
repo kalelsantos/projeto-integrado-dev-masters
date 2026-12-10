@@ -1,0 +1,41 @@
+
+services:
+  dns:
+    image: internetsystemsconsortium/bind9:9.21
+    container_name: mao-na-massa-dns
+    restart: unless-stopped
+    ports:
+      - "53:53/tcp"
+      - "53:53/udp"
+    volumes:
+      - ./dns/named.conf:/etc/bind/named.conf:ro
+      - ./dns/db.maonamassa.test:/etc/bind/db.maonamassa.test:ro
+    networks:
+      - mao-na-massa
+
+  web:
+    image: nginx:alpine
+    container_name: mao-na-massa-web
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    volumes:
+      - ./web:/usr/share/nginx/html:ro
+    networks:
+      - mao-na-massa
+
+  sistema:
+    build:
+      context: ./sistema
+    container_name: mao-na-massa-sistema
+    restart: unless-stopped
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./dados:/app/dados
+    networks:
+      - mao-na-massa
+
+networks:
+  mao-na-massa:
+    driver: bridge
