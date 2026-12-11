@@ -32,7 +32,7 @@ Responsável pelo desenvolvimento da identidade visual, estrutura e responsivida
 **[Regras de Negócio da Infraestrutura de Redes 23.11.2026](./pastas-das-materias/LER/Regra-de-Negócio-Infraestrutura.pdf)**
 
 ## Arquitetura de Redes e IOT (ARI)
-**[Relatório de Infraestrutura 11.12.2026](./pastas-das-materias/ARI/Relatorio_Passo_a_Passo_Docker_Mao_na_Massa.docx)**
+**[Relatório de Infraestrutura 11.12.2026](./pastas-das-materias/ARI/Relatorio_Passo_a_Passo_Docker_Mao_na_Massa.pdf)**
 
 ## Linguagem de Marcação (LIMA)
 **[Repositório Código-Fonte da Landing Page](https://github.com/kalelsantos/projeto-integrado-landing-page)** <br>
@@ -40,7 +40,7 @@ Responsável pelo desenvolvimento da identidade visual, estrutura e responsivida
 **[Protótipo de Alta Fidelidade da Landing Page de divulgação 23.11.2026](https://www.figma.com/design/x2sBcwjTv0GbglUEfwyLu4/Sem-t%C3%ADtulo?node-id=0-1&t=pWz35feYfPoo7tTa-1)**
 
 ## Sistemas Operacionais (SOP)
-**[Relatório de Infraestrutura 11.12.2026](./pastas-das-materias/SOP/Relatorio_Passo_a_Passo_Docker_Mao_na_Massa.docx)**
+**[Relatório de Infraestrutura 11.12.2026](./pastas-das-materias/SOP/Relatorio_Passo_a_Passo_Docker_Mao_na_Massa.pdf)**
 
 ## Lógica de Programação e ÁLgoritmo (LOPAL)
 
