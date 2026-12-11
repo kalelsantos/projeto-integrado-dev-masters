@@ -1,0 +1,18 @@
+
+$TTL 86400
+
+@ IN SOA ns.maonamassa.test. admin.maonamassa.test. (
+    2026112702
+    3600
+    1800
+    604800
+    86400
+)
+
+@       IN NS ns.maonamassa.test.
+
+@       IN A 192.168.1.100
+ns      IN A 192.168.1.100
+www     IN A 192.168.1.100
+sistema IN A 192.168.1.100
+
